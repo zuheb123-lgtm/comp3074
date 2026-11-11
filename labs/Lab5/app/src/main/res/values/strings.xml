@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lab5</string>
+    <string name="title">My GPS Location</string>
+    <string name="latitude_empty">Latitude: --</string>
+    <string name="longitude_empty">Longitude: --</string>
+    <string name="latitude_value">Latitude: %1$f</string>
+    <string name="longitude_value">Longitude: %1$f</string>
+    <string name="waiting_for_gps">Waiting for GPS…</string>
+    <string name="gps_updated">Location updated from GPS</string>
+    <string name="permission_denied">Location permission denied. Please allow precise location in Settings to see your latitude and longitude.</string>
+    <string name="gps_off">GPS is turned off</string>
+</resources>
